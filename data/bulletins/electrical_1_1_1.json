@@ -1,0 +1,55 @@
+[
+  {
+    "id": "ee101_week1",
+    "subject": "مقدمة في الهندسة الكهربائية",
+    "subjectEn": "Introduction to Electrical Engineering",
+    "instructor": "أ.د. أحمد إبراهيم",
+    "week": 1,
+    "title": "أساسيات الهندسة الكهربائية",
+    "description": "التعريف بمجالات الهندسة الكهربائية والمفاهيم الأساسية",
+    "topics": [
+      "تاريخ الكهرباء",
+      "مجالات الهندسة الكهربائية",
+      "الكميات الكهربائية الأساسية",
+      "قانون أوم"
+    ],
+    "links": [
+      {
+        "title": "مقدمة في الهندسة الكهربائية",
+        "url": "https://example.com/ee_intro.pdf",
+        "type": "pdf"
+      }
+    ]
+  },
+  {
+    "id": "circ101_week1",
+    "subject": "نظرية الدوائر الكهربائية",
+    "subjectEn": "Electric Circuit Theory",
+    "instructor": "د. محمد سالم",
+    "week": 1,
+    "title": "عناصر الدوائر الكهربائية",
+    "description": "دراسة العناصر الأساسية للدوائر الكهربائية",
+    "topics": [
+      "المقاومة والجهد والتيار",
+      "قوانين كيرتشوف",
+      "تحليل الدوائر البسيطة"
+    ],
+    "links": [
+      {
+        "title": "دليل تحليل الدوائر",
+        "url": "https://example.com/circuits.pdf",
+        "type": "pdf"
+      },
+      {
+        "title": "محاكي الدوائر الكهربائية",
+        "url": "https://simulator.example.com",
+        "type": "link"
+      }
+    ],
+    "assignment": {
+      "title": "مشروع تصميم دائرة بسيطة",
+      "dueDate": "2024-10-05",
+      "description": "تصميم دائرة كهربائية بسيطة باستخدام المحاكي"
+    }
+  }
+]

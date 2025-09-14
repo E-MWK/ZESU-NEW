@@ -1,0 +1,26 @@
+[
+  {
+    "title": "كويز دوائر كهربائية",
+    "subject_ar": "دوائر كهربائية (1)",
+    "subject_en": "Electric Circuits (1)",
+    "type": "quiz",
+    "date": "2024-10-18",
+    "start": "11:00",
+    "end": "12:00",
+    "room": "قاعة 203",
+    "link": "https://forms.google.com/electrical-quiz",
+    "notes": "المحاضرات 1-4"
+  },
+  {
+    "title": "امتحان برمجة الحاسوب",
+    "subject_ar": "برمجة الحاسوب (2)",
+    "subject_en": "Computer Programming (2)",
+    "type": "midterm",
+    "date": "2024-11-25",
+    "start": "14:00",
+    "end": "16:00",
+    "room": "معمل الحاسوب",
+    "link": "",
+    "notes": "امتحان عملي على الحاسوب"
+  }
+]

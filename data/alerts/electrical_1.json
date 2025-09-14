@@ -1,0 +1,30 @@
+[
+  {
+    "id": "elec_001",
+    "title": "مشروع الدوائر الكهربائية - موعد التسليم",
+    "message": "آخر موعد لتسليم مشروع تصميم الدوائر الكهربائية هو 5 أكتوبر. يجب أن يتضمن المشروع التصميم والمحاكاة والتقرير النهائي.",
+    "type": "assignment",
+    "priority": "high",
+    "date": "2024-09-25",
+    "expiryDate": "2024-10-05",
+    "subject": "CIRC101",
+    "instructor": "د. أحمد إبراهيم",
+    "dueDate": "2024-10-05",
+    "dueTime": "23:59",
+    "submissionMethod": "رفع على منصة التعليم الإلكتروني"
+  },
+  {
+    "id": "elec_002",
+    "title": "ورشة عمل: MATLAB للمهندس الكهربائي",
+    "message": "ورشة عمل لتعلم استخدام MATLAB في حل مسائل الهندسة الكهربائية. التسجيل مطلوب مسبقاً.",
+    "type": "event",
+    "priority": "medium",
+    "date": "2024-09-22",
+    "expiryDate": "2024-10-10",
+    "eventDate": "2024-10-10",
+    "eventTime": "16:00",
+    "location": "معمل الحاسب - قسم الكهرباء",
+    "registrationRequired": true,
+    "registrationDeadline": "2024-10-08"
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "math101_week1",
+    "subject": "الرياضيات (1)",
+    "subjectEn": "Mathematics I",
+    "instructor": "د. محمد أحمد",
+    "week": 1,
+    "title": "مقدمة في حساب التفاضل",
+    "description": "دراسة النهايات والاستمرارية وقواعد الاشتقاق الأساسية",
+    "topics": [
+      "مقدمة في حساب التفاضل",
+      "النهايات والاستمرارية", 
+      "قواعد الاشتقاق الأساسية"
+    ],
+    "links": [
+      {
+        "title": "ملاحظات المحاضرة الأولى",
+        "url": "https://example.com/math101_week1.pdf",
+        "type": "pdf"
+      },
+      {
+        "title": "فيديو شرح النهايات",
+        "url": "https://youtube.com/watch?v=example",
+        "type": "video"
+      }
+    ],
+    "assignment": {
+      "title": "تمارين على النهايات",
+      "dueDate": "2024-09-20",
+      "description": "حل تمارين صفحة 25-30"
+    }
+  },
+  {
+    "id": "phys101_week1",
+    "subject": "الفيزياء (1)",
+    "subjectEn": "Physics I", 
+    "instructor": "د. سارة محمد",
+    "week": 1,
+    "title": "الكميات الفيزيائية والحركة",
+    "description": "دراسة الكميات الفيزيائية والوحدات والحركة في خط مستقيم",
+    "topics": [
+      "الكميات الفيزيائية والوحدات",
+      "الحركة في خط مستقيم",
+      "السرعة والتسارع"
+    ],
+    "links": [
+      {
+        "title": "كتاب الفيزياء - الفصل الأول",
+        "url": "https://example.com/physics_ch1.pdf",
+        "type": "pdf"
+      }
+    ],
+    "assignment": {
+      "title": "تقرير عن الوحدات الدولية",
+      "dueDate": "2024-09-22",
+      "description": "تقرير مكون من صفحتين"
+    }
+  },
+  {
+    "id": "chem101_week1",
+    "subject": "الكيمياء العامة",
+    "subjectEn": "General Chemistry",
+    "instructor": "د. أحمد علي",
+    "week": 1,
+    "title": "تركيب الذرة والجدول الدوري",
+    "description": "دراسة تركيب الذرة والجدول الدوري والروابط الكيميائية",
+    "topics": [
+      "تركيب الذرة",
+      "الجدول الدوري",
+      "الروابط الكيميائية"
+    ],
+    "links": [
+      {
+        "title": "جدول العناصر التفاعلي",
+        "url": "https://periodic-table.example.com",
+        "type": "link"
+      }
+    ]
+  },
+  {
+    "id": "eng101_week1",
+    "subject": "اللغة الإنجليزية",
+    "subjectEn": "English Language",
+    "instructor": "د. نهى إبراهيم",
+    "week": 1,
+    "title": "المصطلحات الهندسية الأساسية",
+    "description": "تعلم المصطلحات الهندسية الأساسية باللغة الإنجليزية",
+    "topics": [
+      "المصطلحات الهندسية الأساسية",
+      "قراءة النصوص التقنية",
+      "الكتابة العلمية"
+    ],
+    "links": [
+      {
+        "title": "قاموس المصطلحات الهندسية",
+        "url": "https://example.com/engineering_terms.pdf",
+        "type": "pdf"
+      }
+    ]
+  }
+]

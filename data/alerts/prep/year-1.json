@@ -1,0 +1,26 @@
+[
+  {
+    "title": "كويز ميكانيكا هندسية (1)",
+    "subject_ar": "ميكانيكا هندسية (1)",
+    "subject_en": "Engineering Mechanics (1)",
+    "type": "quiz",
+    "date": "2024-10-15",
+    "start": "10:00",
+    "end": "11:00",
+    "room": "قاعة 101",
+    "link": "https://forms.google.com/example",
+    "notes": "يرجى إحضار الآلة الحاسبة"
+  },
+  {
+    "title": "امتحان رياضيات هندسية نصف الفصل",
+    "subject_ar": "رياضيات هندسية (1)",
+    "subject_en": "Engineering Mathematics (1)",
+    "type": "midterm",
+    "date": "2024-11-20",
+    "start": "09:00",
+    "end": "12:00",
+    "room": "قاعة الامتحانات الكبرى",
+    "link": "",
+    "notes": "امتحان شامل للوحدات 1-3"
+  }
+]

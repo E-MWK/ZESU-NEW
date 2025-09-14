@@ -1,0 +1,77 @@
+[
+  {
+    "id": "ce101_week1",
+    "subject": "مقدمة في الهندسة المدنية",
+    "subjectEn": "Introduction to Civil Engineering",
+    "instructor": "أ.د. محمد سعد الدين",
+    "week": 1,
+    "title": "نظرة عامة على الهندسة المدنية",
+    "description": "التعريف بتخصصات الهندسة المدنية ومجالات العمل",
+    "topics": [
+      "تاريخ الهندسة المدنية",
+      "تخصصات الهندسة المدنية",
+      "مجالات العمل للمهندس المدني",
+      "المشاريع الهندسية الشهيرة"
+    ],
+    "links": [
+      {
+        "title": "دليل الطالب - قسم الهندسة المدنية",
+        "url": "https://example.com/civil_guide.pdf",
+        "type": "pdf"
+      },
+      {
+        "title": "فيديو: مشاريع هندسية مذهلة",
+        "url": "https://youtube.com/watch?v=civil_projects",
+        "type": "video"
+      }
+    ]
+  },
+  {
+    "id": "math201_week1",
+    "subject": "الرياضيات الهندسية",
+    "subjectEn": "Engineering Mathematics",
+    "instructor": "د. أحمد محمود",
+    "week": 1,
+    "title": "المعادلات التفاضلية",
+    "description": "حل المعادلات التفاضلية وتطبيقاتها في الهندسة",
+    "topics": [
+      "أنواع المعادلات التفاضلية",
+      "طرق الحل الأساسية",
+      "التطبيقات الهندسية"
+    ],
+    "links": [
+      {
+        "title": "ملزمة الرياضيات الهندسية",
+        "url": "https://example.com/eng_math.pdf",
+        "type": "pdf"
+      }
+    ],
+    "assignment": {
+      "title": "حل مسائل المعادلات التفاضلية",
+      "dueDate": "2024-09-25",
+      "description": "حل التمارين 1-10 من الفصل الثاني"
+    }
+  },
+  {
+    "id": "soil101_week1",
+    "subject": "ميكانيكا التربة",
+    "subjectEn": "Soil Mechanics",
+    "instructor": "د. فاطمة أحمد",
+    "week": 1,
+    "title": "خواص التربة الأساسية",
+    "description": "دراسة الخواص الفيزيائية والميكانيكية للتربة",
+    "topics": [
+      "تكوين التربة",
+      "الخواص الفيزيائية",
+      "تصنيف التربة",
+      "اختبارات التربة الأساسية"
+    ],
+    "links": [
+      {
+        "title": "دليل اختبارات التربة",
+        "url": "https://example.com/soil_tests.pdf",
+        "type": "pdf"
+      }
+    ]
+  }
+]

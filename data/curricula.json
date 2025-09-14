@@ -1,0 +1,307 @@
+{
+  "prep": {
+    "semester_1": [
+      { "ar": "ميكانيكا هندسية (1)", "en": "Engineering Mechanics (1)" },
+      { "ar": "رياضيات هندسية (1)", "en": "Engineering Mathematics (1)" },
+      { "ar": "فيزياء هندسية (1)", "en": "Engineering Physics (1)" },
+      { "ar": "الرسم الهندسي (1) والإسقاط", "en": "Engineering Drawing (1) & Projection" },
+      { "ar": "كيمياء هندسية", "en": "Engineering Chemistry" },
+      { "ar": "اللغة الإنجليزية الفنية (1)", "en": "Technical English (1)" },
+      { "ar": "تاريخ الهندسة والتكنولوجيا", "en": "History of Engineering & Technology" }
+    ],
+    "semester_2": [
+      { "ar": "ميكانيكا هندسية (2)", "en": "Engineering Mechanics (2)" },
+      { "ar": "رياضيات هندسية (2)", "en": "Engineering Mathematics (2)" },
+      { "ar": "فيزياء هندسية (2)", "en": "Engineering Physics (2)" },
+      { "ar": "الرسم الهندسي (2)", "en": "Engineering Drawing (2)" },
+      { "ar": "مبادئ هندسة الإنتاج", "en": "Principles of Production Engineering" },
+      { "ar": "برمجة حاسوب (1)", "en": "Computer Programming (1)" },
+      { "ar": "حقوق الإنسان ومكافحة الفساد", "en": "Human Rights & Anti-Corruption" }
+    ]
+  },
+  "electrical": {
+    "year_1": {
+      "semester_1": [
+        { "ar": "دوائر كهربائية (1)", "en": "Electric Circuits (1)" },
+        { "ar": "برمجة الحاسوب (2)", "en": "Computer Programming (2)" },
+        { "ar": "الديناميكا الحرارية", "en": "Thermodynamics" },
+        { "ar": "الإحصاء ونظرية الاحتمالات", "en": "Statistics & Probability" },
+        { "ar": "رياضيات هندسية (3)", "en": "Engineering Mathematics (3)" },
+        { "ar": "اللغة الإنجليزية الفنية (2)", "en": "Technical English (2)" },
+        { "ar": "متطلب جامعي اختياري (1)", "en": "University Elective (1)" }
+      ],
+      "semester_2": [
+        { "ar": "مصادر الطاقة المتجددة وتحويل الطاقة", "en": "Renewable Energy & Energy Conversion" },
+        { "ar": "اختبارات الدوائر الكهربائية", "en": "Tests of Electrical Circuits" },
+        { "ar": "المجالات الكهربائية", "en": "Electric Fields" },
+        { "ar": "تصميم منطقي", "en": "Logic Design" },
+        { "ar": "الهندسة الإلكترونية", "en": "Electronic Engineering" },
+        { "ar": "علم المواد", "en": "Material Science" },
+        { "ar": "فيزياء هندسية (3)", "en": "Engineering Physics (3)" }
+      ]
+    },
+    "year_2": {
+      "semester_1": [
+        { "ar": "دوائر كهربائية (2)", "en": "Electric Circuits (2)" },
+        { "ar": "إلكترونيات قدرة (1)", "en": "Power Electronics (1)" },
+        { "ar": "برمجة تطبيقية", "en": "Applied Programming" },
+        { "ar": "قياسات كهربائية", "en": "Electrical Measurements" },
+        { "ar": "ترشيد وإدارة الطاقة", "en": "Energy Saving & Management" },
+        { "ar": "رياضيات هندسية (8)", "en": "Engineering Mathematics (8)" }
+      ],
+      "semester_2": [
+        { "ar": "هندسة القدرة الكهربائية (1)", "en": "Electrical Power Engineering (1)" },
+        { "ar": "آلات كهربائية (1)", "en": "Electrical Machines (1)" },
+        { "ar": "إلكترونيات قدرة (2)", "en": "Power Electronics (2)" },
+        { "ar": "التركيبات الكهربية في المباني", "en": "Electrical Installations in Buildings" },
+        { "ar": "أجهزة وقياسات كهربائية واختبارات", "en": "Electrical Instrumentations & Tests" },
+        { "ar": "مقرر اختياري (1)", "en": "Elective (1)" },
+        { "ar": "متطلب جامعي اختياري (3)", "en": "University Elective (3)" }
+      ]
+    }
+  },
+  "electronics": {
+    "year_1": {
+      "semester_1": [
+        { "ar": "هندسة إلكترونية (1)", "en": "Electronic Engineering (1)" },
+        { "ar": "أجهزة وقياسات", "en": "Instruments & Measurements" },
+        { "ar": "دوائر كهربائية (1)", "en": "Electric Circuits (1)" },
+        { "ar": "رياضيات هندسية (6)", "en": "Eng. Math (6)" },
+        { "ar": "فيزياء هندسية (3)", "en": "Eng. Physics (3)" },
+        { "ar": "اللغة الإنجليزية الفنية (2)", "en": "Technical English (2)" },
+        { "ar": "متطلب جامعي اختياري (1)", "en": "Univ. Elective (1)" }
+      ],
+      "semester_2": [
+        { "ar": "هندسة إلكترونية (2)", "en": "Electronic Engineering (2)" },
+        { "ar": "تحليل الإشارات والأنظمة", "en": "Signals & Systems" },
+        { "ar": "دوائر كهربائية (2)", "en": "Electric Circuits (2)" },
+        { "ar": "برمجة الحاسوب (2)", "en": "Computer Programming (2)" },
+        { "ar": "الإحصاء والاحتمالات", "en": "Statistics & Probability" },
+        { "ar": "رياضيات هندسية (4)", "en": "Eng. Math (4)" },
+        { "ar": "علم المواد", "en": "Material Science" }
+      ]
+    },
+    "year_2": {
+      "semester_1": [
+        { "ar": "دوائر إلكترونية (1)", "en": "Electronic Circuits (1)" },
+        { "ar": "اتصالات كهربائية", "en": "Electric Communications" },
+        { "ar": "قياسات إلكترونية", "en": "Electronic Measurements" },
+        { "ar": "مجالات كهرومغناطيسية", "en": "Electromagnetic Fields" },
+        { "ar": "معالجة الإشارة الرقمية", "en": "Digital Signal Processing" },
+        { "ar": "برمجة الحاسوب (3)", "en": "Computer Programming (3)" },
+        { "ar": "اختياري (1)", "en": "Elective (1)" }
+      ],
+      "semester_2": [
+        { "ar": "اتصالات رقمية", "en": "Digital Communications" },
+        { "ar": "دوائر إلكترونية (2)", "en": "Electronic Circuits (2)" },
+        { "ar": "معالجة الصور", "en": "Image Processing" },
+        { "ar": "تصميم منطقي", "en": "Logic Design" },
+        { "ar": "اختياري (2)", "en": "Elective (2)" },
+        { "ar": "متطلب جامعي (2)", "en": "Univ. Elective (2)" },
+        { "ar": "متطلب جامعي (3)", "en": "Univ. Elective (3)" }
+      ]
+    }
+  },
+  "cs": {
+    "year_1": {
+      "semester_1": [
+        { "ar": "برمجة الحاسوب (2)", "en": "Computer Programming (2)" },
+        { "ar": "دوائر كهربائية (1)", "en": "Electric Circuits (1)" },
+        { "ar": "الإحصاء والاحتمالات", "en": "Statistics & Probability" },
+        { "ar": "رياضيات هندسية (5)", "en": "Eng. Math (5)" },
+        { "ar": "فيزياء هندسية (3)", "en": "Eng. Physics (3)" },
+        { "ar": "ميكانيكا هندسية (3)", "en": "Engineering Mechanics (3)" },
+        { "ar": "اللغة الإنجليزية الفنية (2)", "en": "Technical English (2)" }
+      ],
+      "semester_2": [
+        { "ar": "برمجة الحاسوب (3)", "en": "Computer Programming (3)" },
+        { "ar": "قياسات كهربائية", "en": "Electrical Measurements" },
+        { "ar": "دوائر كهربائية (2)", "en": "Electric Circuits (2)" },
+        { "ar": "هندسة إلكترونية (1)", "en": "Electronic Engineering (1)" },
+        { "ar": "علم المواد", "en": "Material Science" },
+        { "ar": "متطلب جامعي (1)", "en": "Univ. Elective (1)" }
+      ]
+    },
+    "year_2": {
+      "semester_1": [
+        { "ar": "تصميم منطقي", "en": "Logic Design" },
+        { "ar": "تراكيب بيانات", "en": "Data Structures" },
+        { "ar": "نظم قواعد البيانات", "en": "Database Systems" },
+        { "ar": "مجالات كهربائية", "en": "Electric Fields" },
+        { "ar": "هندسة إلكترونية (2)", "en": "Electronic Engineering (2)" },
+        { "ar": "ديناميكا حرارية وموائع", "en": "Thermo-Fluid Dynamics" },
+        { "ar": "متطلب جامعي (2)", "en": "Univ. Elective (2)" }
+      ],
+      "semester_2": [
+        { "ar": "تحكم آلي", "en": "Automatic Control" },
+        { "ar": "خوارزميات", "en": "Algorithms" },
+        { "ar": "تصميم العتاد", "en": "Hardware Design" },
+        { "ar": "آلات كهربائية", "en": "Electrical Machines" },
+        { "ar": "أجهزة كهربائية واختبارات", "en": "Electrical Devices & Testing" },
+        { "ar": "رياضيات هندسية (4)", "en": "Eng. Math (4)" }
+      ]
+    }
+  },
+  "mechanical-power": {
+    "year_1": {
+      "semester_1": [
+        { "ar": "ديناميكا حرارية (1)", "en": "Thermodynamics (1)" },
+        { "ar": "تكنولوجيا الإنتاج", "en": "Production Technology" },
+        { "ar": "علم المواد", "en": "Material Science" },
+        { "ar": "الهندسة الكهربائية والإلكترونية", "en": "Electrical & Electronics Engineering" },
+        { "ar": "رياضيات هندسية (3)", "en": "Eng. Math (3)" },
+        { "ar": "اللغة الإنجليزية الفنية (2)", "en": "Technical English (2)" },
+        { "ar": "متطلب جامعي (1)", "en": "Univ. Elective (1)" }
+      ],
+      "semester_2": [
+        { "ar": "ميكانيكا الموائع (1)", "en": "Fluid Mechanics (1)" },
+        { "ar": "ميكانيكا الآلات (1)", "en": "Mechanics of Machines (1)" },
+        { "ar": "الرسم الهندسي الميكانيكي", "en": "Mechanical Engineering Drawing" },
+        { "ar": "الآلات الكهربائية والتحكم", "en": "Electrical Machines & Control" },
+        { "ar": "برمجة الحاسوب (2)", "en": "Computer Programming (2)" },
+        { "ar": "نظرية المنشآت", "en": "Theory of Structures" }
+      ]
+    },
+    "year_2": {
+      "semester_1": [
+        { "ar": "ديناميكا حرارية (2)", "en": "Thermodynamics (2)" },
+        { "ar": "ميكانيكا الموائع (2)", "en": "Fluid Mechanics (2)" },
+        { "ar": "انتقال الحرارة (1)", "en": "Heat Transfer (1)" },
+        { "ar": "تحليل الإجهادات", "en": "Stress Analysis" },
+        { "ar": "مبادئ علم الفلزات", "en": "Principles of Metallurgy" },
+        { "ar": "طاقة متجددة", "en": "Renewable Energy" },
+        { "ar": "متطلب جامعي (2)", "en": "Univ. Elective (2)" }
+      ],
+      "semester_2": [
+        { "ar": "رياضيات وإحصاء هندسي", "en": "Math & Eng. Statistics" },
+        { "ar": "نظريات القياس والمعايرة", "en": "Measurement & Calibration" },
+        { "ar": "طرق عددية", "en": "Numerical Methods" },
+        { "ar": "مصادر الطاقة واقتصادياتها", "en": "Energy Resources & Economics" },
+        { "ar": "ديناميكا الغازات", "en": "Gas Dynamics" },
+        { "ar": "أساسيات تصميم الماكينات", "en": "Machine Design Fundamentals" },
+        { "ar": "متطلب جامعي (3)", "en": "Univ. Elective (3)" }
+      ]
+    }
+  },
+  "mechanical-production": {
+    "year_1": {
+      "semester_1": [
+        { "ar": "أساسيات ميكانيكا المواد الصلبة", "en": "Fundamentals of Solid Mechanics" },
+        { "ar": "تكنولوجيا الإنتاج (1)", "en": "Production Technology (1)" },
+        { "ar": "ديناميكا حرارية", "en": "Thermodynamics" },
+        { "ar": "الإحصاء والاحتمالات", "en": "Statistics & Probability" },
+        { "ar": "علم المواد", "en": "Material Science" },
+        { "ar": "رياضيات هندسية (4)", "en": "Eng. Math (4)" },
+        { "ar": "متطلب جامعي (1)", "en": "Univ. Elective (1)" }
+      ],
+      "semester_2": [
+        { "ar": "ميكانيكا الآلات (1)", "en": "Mechanics of Machines (1)" },
+        { "ar": "الرسم الهندسي الميكانيكي", "en": "Mechanical Engineering Drawing" },
+        { "ar": "ميكانيكا الموائع", "en": "Fluid Mechanics" },
+        { "ar": "انتقال الحرارة", "en": "Heat Transfer" },
+        { "ar": "برمجة الحاسوب (2)", "en": "Computer Programming (2)" },
+        { "ar": "اللغة الإنجليزية الفنية (2)", "en": "Technical English (2)" }
+      ]
+    },
+    "year_2": {
+      "semester_1": [
+        { "ar": "تحليل الإجهادات", "en": "Stress Analysis" },
+        { "ar": "ميكانيكا الآلات (2)", "en": "Mechanics of Machines (2)" },
+        { "ar": "تكنولوجيا الإنتاج (2)", "en": "Production Technology (2)" },
+        { "ar": "بحوث العمليات", "en": "Operations Research" },
+        { "ar": "علم الفلزات", "en": "Metallurgy" },
+        { "ar": "متطلب جامعي (3)", "en": "Univ. Elective (3)" }
+      ],
+      "semester_2": [
+        { "ar": "المرونة واللدونة", "en": "Elasticity & Plasticity" },
+        { "ar": "التصميم الميكانيكي (1)", "en": "Mechanical Design (1)" },
+        { "ar": "مقرر اختياري (1)", "en": "Elective (1)" },
+        { "ar": "هندسة النظم والتحليل والنمذجة", "en": "Systems Eng., Analysis & Modeling" },
+        { "ar": "نظم الرقابة والجودة", "en": "Monitoring & Quality Control Systems" },
+        { "ar": "إلكترونيات وقدرة كهربائية", "en": "Electronics & Electrical Power" }
+      ]
+    }
+  },
+  "civil": {
+    "year_1": {
+      "semester_1": [
+        { "ar": "تحليل إنشائي (1)", "en": "Structural Analysis (1)" },
+        { "ar": "الرفع المساحي (المستوي)", "en": "Plane Surveying" },
+        { "ar": "الرسم المدني (1)", "en": "Civil Drawing (1)" },
+        { "ar": "رياضيات هندسية (3)", "en": "Eng. Math (3)" },
+        { "ar": "علم المواد", "en": "Material Science" },
+        { "ar": "اللغة الإنجليزية الفنية (2)", "en": "Technical English (2)" }
+      ],
+      "semester_2": [
+        { "ar": "ميكانيكا إنشائية (1)", "en": "Structural Mechanics (1)" },
+        { "ar": "تكنولوجيا الخرسانة (1)", "en": "Concrete Technology (1)" },
+        { "ar": "الجيولوجيا الهندسية", "en": "Engineering Geology" },
+        { "ar": "الرسم المدني (2)", "en": "Civil Drawing (2)" },
+        { "ar": "رياضيات وإحصاء", "en": "Mathematics & Statistics" },
+        { "ar": "خواص واختبار المواد (1)", "en": "Properties & Testing of Materials (1)" },
+        { "ar": "متطلب جامعي (1)", "en": "Univ. Elective (1)" }
+      ]
+    },
+    "year_2": {
+      "semester_1": [
+        { "ar": "تحليل إنشائي (2)", "en": "Structural Analysis (2)" },
+        { "ar": "ميكانيكا التربة (1)", "en": "Soil Mechanics (1)" },
+        { "ar": "الهيدرولوجيا (1)", "en": "Hydrology (1)" },
+        { "ar": "ميكانيكا الموائع", "en": "Fluid Mechanics" },
+        { "ar": "إنشاء مباني", "en": "Building Construction" },
+        { "ar": "متطلب جامعي (2)", "en": "Univ. Elective (2)" },
+        { "ar": "متطلب جامعي (3)", "en": "Univ. Elective (3)" }
+      ],
+      "semester_2": [
+        { "ar": "ميكانيكا إنشائية (2)", "en": "Structural Mechanics (2)" },
+        { "ar": "خرسانة مسلحة (1)", "en": "Reinforced Concrete (1)" },
+        { "ar": "الجيوديسيا والمساحة الجوية", "en": "Geodesy & Aerial Surveying" },
+        { "ar": "هندسة التشييد (1)", "en": "Construction Engineering (1)" },
+        { "ar": "هندسة الري والصرف", "en": "Irrigation & Drainage Engineering" },
+        { "ar": "القانون والحقوق", "en": "Law & Rights" }
+      ]
+    }
+  },
+  "architecture": {
+    "year_1": {
+      "semester_1": [
+        { "ar": "التصميم المعماري (1) — أ", "en": "Architectural Design (1) – A" },
+        { "ar": "إنشاء مباني (مستمر)", "en": "Building Construction (cont.)" },
+        { "ar": "تاريخ ونظريات العمارة (1)", "en": "History & Theories of Architecture (1)" },
+        { "ar": "دراسات بصرية", "en": "Visual Studies" },
+        { "ar": "نظرية المنشآت", "en": "Theory of Structures" },
+        { "ar": "اللغة الإنجليزية الفنية (2)", "en": "Technical English (2)" },
+        { "ar": "أخلاقيات المهنة", "en": "Ethics of Career" }
+      ],
+      "semester_2": [
+        { "ar": "إنشاء مباني (مستمر)", "en": "Building Construction (cont.)" },
+        { "ar": "التصميم المعماري (1) — ب", "en": "Architectural Design (1) – B" },
+        { "ar": "إسقاط وظلال ومنظور", "en": "Sciagraphy & Perspective" },
+        { "ar": "خواص ومقاومة المواد", "en": "Properties & Strength of Materials" },
+        { "ar": "المساحة", "en": "Surveying" },
+        { "ar": "مقرر اختياري (1)", "en": "Elective (1)" },
+        { "ar": "مدخل إلى تاريخ الحضارات", "en": "Intro to History of Civilizations" }
+      ]
+    },
+    "year_2": {
+      "semester_1": [
+        { "ar": "التصميم المعماري (2) — أ", "en": "Architectural Design (2) – A" },
+        { "ar": "إنشاء مباني ومواد (مستمر)", "en": "Building Construction & Materials (cont.)" },
+        { "ar": "تاريخ ونظريات العمارة (2)", "en": "History & Theories of Architecture (2)" },
+        { "ar": "التحكم البيئي", "en": "Environmental Control" },
+        { "ar": "ميكانيكا التربة والأساسات", "en": "Soil Mechanics & Foundations" },
+        { "ar": "المنهج العلمي", "en": "Scientific Method" },
+        { "ar": "متطلب جامعي (1)", "en": "Univ. Elective (1)" }
+      ],
+      "semester_2": [
+        { "ar": "إنشاء مباني ومواد (مستمر)", "en": "Building Construction & Materials (cont.)" },
+        { "ar": "التصميم المعماري (2) — ب", "en": "Architectural Design (2) – B" },
+        { "ar": "تاريخ ونظريات التخطيط", "en": "History & Theories of Planning" },
+        { "ar": "الخرسانة المسلحة والمنشآت المعدنية", "en": "Reinforced Concrete & Steel Structures" },
+        { "ar": "مقرر اختياري (2)", "en": "Elective (2)" },
+        { "ar": "الإحصاء والاحتمالات", "en": "Statistics & Probability" },
+        { "ar": "تصميم الموقع واللاندسكيب", "en": "Sites Landscape" }
+      ]
+    }
+  }
+}

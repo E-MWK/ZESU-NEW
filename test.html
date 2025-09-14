@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبار موقع اتحاد طلاب هندسة الزقازيق</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .test-container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .test-header {
+            text-align: center;
+            margin-bottom: 30px;
+            color: var(--primary-color);
+        }
+        
+        .test-results {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            border: 1px solid #e9ecef;
+        }
+        
+        .test-button {
+            display: block;
+            width: 200px;
+            margin: 20px auto;
+            padding: 12px 20px;
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        
+        .test-button:hover {
+            background: var(--primary-dark);
+        }
+        
+        .status-indicator {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            margin-left: 8px;
+        }
+        
+        .status-loading {
+            background: #ffc107;
+            animation: pulse 1.5s infinite;
+        }
+        
+        .status-success {
+            background: #28a745;
+        }
+        
+        .status-error {
+            background: #dc3545;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+    </style>
+</head>
+<body class="page-test">
+    <div class="test-container">
+        <div class="test-header">
+            <h1>اختبار موقع اتحاد طلاب هندسة الزقازيق</h1>
+            <p>هذه الصفحة تختبر جميع وظائف الموقع للتأكد من عملها بشكل صحيح</p>
+        </div>
+        
+        <div class="test-status">
+            <p>
+                حالة الاختبار: 
+                <span class="status-indicator status-loading" id="statusIndicator"></span>
+                <span id="statusText">جاري التحضير...</span>
+            </p>
+        </div>
+        
+        <button class="test-button" onclick="runZESUTests()" id="testButton">
+            تشغيل الاختبار
+        </button>
+        
+        <div class="test-results" id="testResults" style="display: none;">
+            <h3>نتائج الاختبار:</h3>
+            <pre id="testOutput">سيتم عرض نتائج الاختبار هنا...</pre>
+        </div>
+        
+        <div class="test-navigation">
+            <h3>روابط سريعة للاختبار:</h3>
+            <ul style="list-style: none; padding: 0;">
+                <li style="margin: 10px 0;">
+                    <a href="index.html" style="color: var(--primary-color); text-decoration: none;">
+                        🏠 الصفحة الرئيسية
+                    </a>
+                </li>
+                <li style="margin: 10px 0;">
+                    <a href="departments.html" style="color: var(--primary-color); text-decoration: none;">
+                        🏛️ الأقسام
+                    </a>
+                </li>
+                <li style="margin: 10px 0;">
+                    <a href="curricula.html" style="color: var(--primary-color); text-decoration: none;">
+                        📚 المناهج الدراسية
+                    </a>
+                </li>
+                <li style="margin: 10px 0;">
+                    <a href="alerts.html" style="color: var(--primary-color); text-decoration: none;">
+                        🔔 التنبيهات
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/utils.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/test.js"></script>
+    
+    <script>
+        // Override the test function to update the UI
+        const originalRunTests = window.runZESUTests;
+        window.runZESUTests = async function() {
+            const statusIndicator = document.getElementById('statusIndicator');
+            const statusText = document.getElementById('statusText');
+            const testResults = document.getElementById('testResults');
+            const testOutput = document.getElementById('testOutput');
+            const testButton = document.getElementById('testButton');
+            
+            // Update status to running
+            statusIndicator.className = 'status-indicator status-loading';
+            statusText.textContent = 'جاري تشغيل الاختبارات...';
+            testButton.disabled = true;
+            testButton.textContent = 'جاري التشغيل...';
+            testResults.style.display = 'block';
+            
+            // Capture console output
+            const originalLog = console.log;
+            const originalError = console.error;
+            let output = '';
+            
+            console.log = function(...args) {
+                output += args.join(' ') + '\n';
+                originalLog.apply(console, args);
+                testOutput.textContent = output;
+            };
+            
+            console.error = function(...args) {
+                output += 'ERROR: ' + args.join(' ') + '\n';
+                originalError.apply(console, args);
+                testOutput.textContent = output;
+            };
+            
+            try {
+                const results = await originalRunTests();
+                
+                // Update status based on results
+                if (results.failed === 0) {
+                    statusIndicator.className = 'status-indicator status-success';
+                    statusText.textContent = 'جميع الاختبارات نجحت!';
+                } else {
+                    statusIndicator.className = 'status-indicator status-error';
+                    statusText.textContent = `فشل ${results.failed} اختبار من ${results.passed + results.failed}`;
+                }
+                
+            } catch (error) {
+                statusIndicator.className = 'status-indicator status-error';
+                statusText.textContent = 'خطأ في تشغيل الاختبارات';
+                output += 'FATAL ERROR: ' + error.message + '\n';
+                testOutput.textContent = output;
+            }
+            
+            // Restore console
+            console.log = originalLog;
+            console.error = originalError;
+            
+            // Re-enable button
+            testButton.disabled = false;
+            testButton.textContent = 'إعادة تشغيل الاختبار';
+        };
+        
+        // Auto-run tests after page loads
+        setTimeout(() => {
+            const statusIndicator = document.getElementById('statusIndicator');
+            const statusText = document.getElementById('statusText');
+            
+            statusIndicator.className = 'status-indicator status-success';
+            statusText.textContent = 'جاهز للاختبار';
+        }, 1000);
+    </script>
+</body>
+</html>

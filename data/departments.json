@@ -1,0 +1,82 @@
+[
+  {
+    "id": "prep",
+    "slug": "prep",
+    "name": "Preparatory Year",
+    "nameEn": "Preparatory Year",
+    "color": "#2196F3",
+    "gradient": { "start": "#2196F3", "end": "#21CBF3" },
+    "icon": "\ud83d\udcd8",
+    "years": [1]
+  },
+  {
+    "id": "civil",
+    "slug": "civil",
+    "name": "Civil Engineering",
+    "nameEn": "Civil Engineering",
+    "color": "#4CAF50",
+    "gradient": { "start": "#4CAF50", "end": "#8BC34A" },
+    "icon": "\ud83d\uddfa\ufe0f",
+    "years": [1, 2, 3, 4, 5]
+  },
+  {
+    "id": "architecture",
+    "slug": "architecture",
+    "name": "Architecture",
+    "nameEn": "Architecture",
+    "color": "#FF9800",
+    "gradient": { "start": "#FF9800", "end": "#FFC107" },
+    "icon": "\ud83c\udfdb\ufe0f",
+    "years": [1, 2, 3, 4, 5]
+  },
+  {
+    "id": "electrical",
+    "slug": "electrical",
+    "name": "Electrical Engineering",
+    "nameEn": "Electrical Engineering",
+    "color": "#FFC107",
+    "gradient": { "start": "#FFC107", "end": "#FFEB3B" },
+    "icon": "\u26a1",
+    "years": [1, 2, 3, 4, 5]
+  },
+  {
+    "id": "electronics",
+    "slug": "electronics",
+    "name": "Electronics & Communications",
+    "nameEn": "Electronics & Communications",
+    "color": "#06B6D4",
+    "gradient": { "start": "#06B6D4", "end": "#67E8F9" },
+    "icon": "\ud83d\udce1",
+    "years": [1, 2, 3, 4, 5]
+  },
+  {
+    "id": "cs",
+    "slug": "cs",
+    "name": "Computer Engineering",
+    "nameEn": "Computer Engineering",
+    "color": "#00BCD4",
+    "gradient": { "start": "#00BCD4", "end": "#80DEEA" },
+    "icon": "\ud83d\udcbb",
+    "years": [1, 2, 3, 4, 5]
+  },
+  {
+    "id": "mechanical-power",
+    "slug": "mechanical-power",
+    "name": "Mechanical Power Engineering",
+    "nameEn": "Mechanical Power Engineering",
+    "color": "#9C27B0",
+    "gradient": { "start": "#9C27B0", "end": "#BA68C8" },
+    "icon": "\ud83d\udd27",
+    "years": [1, 2, 3, 4, 5]
+  },
+  {
+    "id": "mechanical-production",
+    "slug": "mechanical-production",
+    "name": "Mechanical Production Engineering",
+    "nameEn": "Mechanical Production Engineering",
+    "color": "#795548",
+    "gradient": { "start": "#795548", "end": "#A1887F" },
+    "icon": "\u2699\ufe0f",
+    "years": [1, 2, 3, 4, 5]
+  }
+]

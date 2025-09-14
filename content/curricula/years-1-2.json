@@ -1,0 +1,307 @@
+{
+  "prep": {
+    "s1": [
+      { "subject": "ميكانيكا هندسية (1)", "subjectEn": "Engineering Mechanics (1)" },
+      { "subject": "رياضيات هندسية (1)", "subjectEn": "Engineering Mathematics (1)" },
+      { "subject": "فيزياء هندسية (1)", "subjectEn": "Engineering Physics (1)" },
+      { "subject": "الرسم الهندسي (1) والإسقاط", "subjectEn": "Engineering Drawing (1) & Projection" },
+      { "subject": "كيمياء هندسية", "subjectEn": "Engineering Chemistry" },
+      { "subject": "اللغة الإنجليزية الفنية (1)", "subjectEn": "Technical English (1)" },
+      { "subject": "تاريخ الهندسة والتكنولوجيا", "subjectEn": "History of Engineering & Technology" }
+    ],
+    "s2": [
+      { "subject": "ميكانيكا هندسية (2)", "subjectEn": "Engineering Mechanics (2)" },
+      { "subject": "رياضيات هندسية (2)", "subjectEn": "Engineering Mathematics (2)" },
+      { "subject": "فيزياء هندسية (2)", "subjectEn": "Engineering Physics (2)" },
+      { "subject": "الرسم الهندسي (2)", "subjectEn": "Engineering Drawing (2)" },
+      { "subject": "مبادئ هندسة الإنتاج", "subjectEn": "Principles of Production Engineering" },
+      { "subject": "برمجة حاسوب (1)", "subjectEn": "Computer Programming (1)" },
+      { "subject": "حقوق الإنسان ومكافحة الفساد", "subjectEn": "Human Rights & Anti-Corruption" }
+    ]
+  },
+  "electrical": {
+    "y1": {
+      "s1": [
+        { "subject": "دوائر كهربائية (1)", "subjectEn": "Electric Circuits (1)" },
+        { "subject": "برمجة الحاسوب (2)", "subjectEn": "Computer Programming (2)" },
+        { "subject": "الديناميكا الحرارية", "subjectEn": "Thermodynamics" },
+        { "subject": "الإحصاء ونظرية الاحتمالات", "subjectEn": "Statistics & Probability" },
+        { "subject": "رياضيات هندسية (3)", "subjectEn": "Engineering Mathematics (3)" },
+        { "subject": "اللغة الإنجليزية الفنية (2)", "subjectEn": "Technical English (2)" },
+        { "subject": "متطلب جامعي اختياري (1)", "subjectEn": "University Elective (1)" }
+      ],
+      "s2": [
+        { "subject": "مصادر الطاقة المتجددة وتحويل الطاقة", "subjectEn": "Renewable Energy & Energy Conversion" },
+        { "subject": "اختبارات الدوائر الكهربائية", "subjectEn": "Tests of Electrical Circuits" },
+        { "subject": "المجالات الكهربائية", "subjectEn": "Electric Fields" },
+        { "subject": "تصميم منطقي", "subjectEn": "Logic Design" },
+        { "subject": "الهندسة الإلكترونية", "subjectEn": "Electronic Engineering" },
+        { "subject": "علم المواد", "subjectEn": "Material Science" },
+        { "subject": "فيزياء هندسية (3)", "subjectEn": "Engineering Physics (3)" }
+      ]
+    },
+    "y2": {
+      "s1": [
+        { "subject": "دوائر كهربائية (2)", "subjectEn": "Electric Circuits (2)" },
+        { "subject": "إلكترونيات قدرة (1)", "subjectEn": "Power Electronics (1)" },
+        { "subject": "برمجة تطبيقية", "subjectEn": "Applied Programming" },
+        { "subject": "قياسات كهربائية", "subjectEn": "Electrical Measurements" },
+        { "subject": "ترشيد وإدارة الطاقة", "subjectEn": "Energy Saving & Management" },
+        { "subject": "رياضيات هندسية (8)", "subjectEn": "Engineering Mathematics (8)" }
+      ],
+      "s2": [
+        { "subject": "هندسة القدرة الكهربائية (1)", "subjectEn": "Electrical Power Engineering (1)" },
+        { "subject": "آلات كهربائية (1)", "subjectEn": "Electrical Machines (1)" },
+        { "subject": "إلكترونيات قدرة (2)", "subjectEn": "Power Electronics (2)" },
+        { "subject": "التركيبات الكهربية في المباني", "subjectEn": "Electrical Installations in Buildings" },
+        { "subject": "أجهزة وقياسات كهربائية واختبارات", "subjectEn": "Electrical Instrumentations & Tests" },
+        { "subject": "مقرر اختياري (1)", "subjectEn": "Elective (1)" },
+        { "subject": "متطلب جامعي اختياري (3)", "subjectEn": "University Elective (3)" }
+      ]
+    }
+  },
+  "electronics": {
+    "y1": {
+      "s1": [
+        { "subject": "هندسة إلكترونية (1)", "subjectEn": "Electronic Engineering (1)" },
+        { "subject": "أجهزة وقياسات", "subjectEn": "Instruments & Measurements" },
+        { "subject": "دوائر كهربائية (1)", "subjectEn": "Electric Circuits (1)" },
+        { "subject": "رياضيات هندسية (6)", "subjectEn": "Eng. Math (6)" },
+        { "subject": "فيزياء هندسية (3)", "subjectEn": "Eng. Physics (3)" },
+        { "subject": "اللغة الإنجليزية الفنية (2)", "subjectEn": "Technical English (2)" },
+        { "subject": "متطلب جامعي اختياري (1)", "subjectEn": "Univ. Elective (1)" }
+      ],
+      "s2": [
+        { "subject": "هندسة إلكترونية (2)", "subjectEn": "Electronic Engineering (2)" },
+        { "subject": "تحليل الإشارات والأنظمة", "subjectEn": "Signals & Systems" },
+        { "subject": "دوائر كهربائية (2)", "subjectEn": "Electric Circuits (2)" },
+        { "subject": "برمجة الحاسوب (2)", "subjectEn": "Computer Programming (2)" },
+        { "subject": "الإحصاء والاحتمالات", "subjectEn": "Statistics & Probability" },
+        { "subject": "رياضيات هندسية (4)", "subjectEn": "Eng. Math (4)" },
+        { "subject": "علم المواد", "subjectEn": "Material Science" }
+      ]
+    },
+    "y2": {
+      "s1": [
+        { "subject": "دوائر إلكترونية (1)", "subjectEn": "Electronic Circuits (1)" },
+        { "subject": "اتصالات كهربائية", "subjectEn": "Electric Communications" },
+        { "subject": "قياسات إلكترونية", "subjectEn": "Electronic Measurements" },
+        { "subject": "مجالات كهرومغناطيسية", "subjectEn": "Electromagnetic Fields" },
+        { "subject": "معالجة الإشارة الرقمية", "subjectEn": "Digital Signal Processing" },
+        { "subject": "برمجة الحاسوب (3)", "subjectEn": "Computer Programming (3)" },
+        { "subject": "اختياري (1)", "subjectEn": "Elective (1)" }
+      ],
+      "s2": [
+        { "subject": "اتصالات رقمية", "subjectEn": "Digital Communications" },
+        { "subject": "دوائر إلكترونية (2)", "subjectEn": "Electronic Circuits (2)" },
+        { "subject": "معالجة الصور", "subjectEn": "Image Processing" },
+        { "subject": "تصميم منطقي", "subjectEn": "Logic Design" },
+        { "subject": "اختياري (2)", "subjectEn": "Elective (2)" },
+        { "subject": "متطلب جامعي (2)", "subjectEn": "Univ. Elective (2)" },
+        { "subject": "متطلب جامعي (3)", "subjectEn": "Univ. Elective (3)" }
+      ]
+    }
+  },
+  "cs": {
+    "y1": {
+      "s1": [
+        { "subject": "برمجة الحاسوب (2)", "subjectEn": "Computer Programming (2)" },
+        { "subject": "دوائر كهربائية (1)", "subjectEn": "Electric Circuits (1)" },
+        { "subject": "الإحصاء والاحتمالات", "subjectEn": "Statistics & Probability" },
+        { "subject": "رياضيات هندسية (5)", "subjectEn": "Eng. Math (5)" },
+        { "subject": "فيزياء هندسية (3)", "subjectEn": "Eng. Physics (3)" },
+        { "subject": "ميكانيكا هندسية (3)", "subjectEn": "Engineering Mechanics (3)" },
+        { "subject": "اللغة الإنجليزية الفنية (2)", "subjectEn": "Technical English (2)" }
+      ],
+      "s2": [
+        { "subject": "برمجة الحاسوب (3)", "subjectEn": "Computer Programming (3)" },
+        { "subject": "قياسات كهربائية", "subjectEn": "Electrical Measurements" },
+        { "subject": "دوائر كهربائية (2)", "subjectEn": "Electric Circuits (2)" },
+        { "subject": "هندسة إلكترونية (1)", "subjectEn": "Electronic Engineering (1)" },
+        { "subject": "علم المواد", "subjectEn": "Material Science" },
+        { "subject": "متطلب جامعي (1)", "subjectEn": "Univ. Elective (1)" }
+      ]
+    },
+    "y2": {
+      "s1": [
+        { "subject": "تصميم منطقي", "subjectEn": "Logic Design" },
+        { "subject": "تراكيب بيانات", "subjectEn": "Data Structures" },
+        { "subject": "نظم قواعد البيانات", "subjectEn": "Database Systems" },
+        { "subject": "مجالات كهربائية", "subjectEn": "Electric Fields" },
+        { "subject": "هندسة إلكترونية (2)", "subjectEn": "Electronic Engineering (2)" },
+        { "subject": "ديناميكا حرارية وموائع", "subjectEn": "Thermo-Fluid Dynamics" },
+        { "subject": "متطلب جامعي (2)", "subjectEn": "Univ. Elective (2)" }
+      ],
+      "s2": [
+        { "subject": "تحكم آلي", "subjectEn": "Automatic Control" },
+        { "subject": "خوارزميات", "subjectEn": "Algorithms" },
+        { "subject": "تصميم العتاد", "subjectEn": "Hardware Design" },
+        { "subject": "آلات كهربائية", "subjectEn": "Electrical Machines" },
+        { "subject": "أجهزة كهربائية واختبارات", "subjectEn": "Electrical Devices & Testing" },
+        { "subject": "رياضيات هندسية (4)", "subjectEn": "Eng. Math (4)" }
+      ]
+    }
+  },
+  "mechanical-power": {
+    "y1": {
+      "s1": [
+        { "subject": "ديناميكا حرارية (1)", "subjectEn": "Thermodynamics (1)" },
+        { "subject": "تكنولوجيا الإنتاج", "subjectEn": "Production Technology" },
+        { "subject": "علم المواد", "subjectEn": "Material Science" },
+        { "subject": "الهندسة الكهربائية والإلكترونية", "subjectEn": "Electrical & Electronics Engineering" },
+        { "subject": "رياضيات هندسية (3)", "subjectEn": "Eng. Math (3)" },
+        { "subject": "اللغة الإنجليزية الفنية (2)", "subjectEn": "Technical English (2)" },
+        { "subject": "متطلب جامعي (1)", "subjectEn": "Univ. Elective (1)" }
+      ],
+      "s2": [
+        { "subject": "ميكانيكا الموائع (1)", "subjectEn": "Fluid Mechanics (1)" },
+        { "subject": "ميكانيكا الآلات (1)", "subjectEn": "Mechanics of Machines (1)" },
+        { "subject": "الرسم الهندسي الميكانيكي", "subjectEn": "Mechanical Engineering Drawing" },
+        { "subject": "الآلات الكهربائية والتحكم", "subjectEn": "Electrical Machines & Control" },
+        { "subject": "برمجة الحاسوب (2)", "subjectEn": "Computer Programming (2)" },
+        { "subject": "نظرية المنشآت", "subjectEn": "Theory of Structures" }
+      ]
+    },
+    "y2": {
+      "s1": [
+        { "subject": "ديناميكا حرارية (2)", "subjectEn": "Thermodynamics (2)" },
+        { "subject": "ميكانيكا الموائع (2)", "subjectEn": "Fluid Mechanics (2)" },
+        { "subject": "انتقال الحرارة (1)", "subjectEn": "Heat Transfer (1)" },
+        { "subject": "تحليل الإجهادات", "subjectEn": "Stress Analysis" },
+        { "subject": "مبادئ علم الفلزات", "subjectEn": "Principles of Metallurgy" },
+        { "subject": "طاقة متجددة", "subjectEn": "Renewable Energy" },
+        { "subject": "متطلب جامعي (2)", "subjectEn": "Univ. Elective (2)" }
+      ],
+      "s2": [
+        { "subject": "رياضيات وإحصاء هندسي", "subjectEn": "Math & Eng. Statistics" },
+        { "subject": "نظريات القياس والمعايرة", "subjectEn": "Measurement & Calibration" },
+        { "subject": "طرق عددية", "subjectEn": "Numerical Methods" },
+        { "subject": "مصادر الطاقة واقتصادياتها", "subjectEn": "Energy Resources & Economics" },
+        { "subject": "ديناميكا الغازات", "subjectEn": "Gas Dynamics" },
+        { "subject": "أساسيات تصميم الماكينات", "subjectEn": "Machine Design Fundamentals" },
+        { "subject": "متطلب جامعي (3)", "subjectEn": "Univ. Elective (3)" }
+      ]
+    }
+  },
+  "mechanical-production": {
+    "y1": {
+      "s1": [
+        { "subject": "أساسيات ميكانيكا المواد الصلبة", "subjectEn": "Fundamentals of Solid Mechanics" },
+        { "subject": "تكنولوجيا الإنتاج (1)", "subjectEn": "Production Technology (1)" },
+        { "subject": "ديناميكا حرارية", "subjectEn": "Thermodynamics" },
+        { "subject": "الإحصاء والاحتمالات", "subjectEn": "Statistics & Probability" },
+        { "subject": "علم المواد", "subjectEn": "Material Science" },
+        { "subject": "رياضيات هندسية (4)", "subjectEn": "Eng. Math (4)" },
+        { "subject": "متطلب جامعي (1)", "subjectEn": "Univ. Elective (1)" }
+      ],
+      "s2": [
+        { "subject": "ميكانيكا الآلات (1)", "subjectEn": "Mechanics of Machines (1)" },
+        { "subject": "الرسم الهندسي الميكانيكي", "subjectEn": "Mechanical Engineering Drawing" },
+        { "subject": "ميكانيكا الموائع", "subjectEn": "Fluid Mechanics" },
+        { "subject": "انتقال الحرارة", "subjectEn": "Heat Transfer" },
+        { "subject": "برمجة الحاسوب (2)", "subjectEn": "Computer Programming (2)" },
+        { "subject": "اللغة الإنجليزية الفنية (2)", "subjectEn": "Technical English (2)" }
+      ]
+    },
+    "y2": {
+      "s1": [
+        { "subject": "تحليل الإجهادات", "subjectEn": "Stress Analysis" },
+        { "subject": "ميكانيكا الآلات (2)", "subjectEn": "Mechanics of Machines (2)" },
+        { "subject": "تكنولوجيا الإنتاج (2)", "subjectEn": "Production Technology (2)" },
+        { "subject": "بحوث العمليات", "subjectEn": "Operations Research" },
+        { "subject": "علم الفلزات", "subjectEn": "Metallurgy" },
+        { "subject": "متطلب جامعي (3)", "subjectEn": "Univ. Elective (3)" }
+      ],
+      "s2": [
+        { "subject": "المرونة واللدونة", "subjectEn": "Elasticity & Plasticity" },
+        { "subject": "التصميم الميكانيكي (1)", "subjectEn": "Mechanical Design (1)" },
+        { "subject": "مقرر اختياري (1)", "subjectEn": "Elective (1)" },
+        { "subject": "هندسة النظم والتحليل والنمذجة", "subjectEn": "Systems Eng., Analysis & Modeling" },
+        { "subject": "نظم الرقابة والجودة", "subjectEn": "Monitoring & Quality Control Systems" },
+        { "subject": "إلكترونيات وقدرة كهربائية", "subjectEn": "Electronics & Electrical Power" }
+      ]
+    }
+  },
+  "civil": {
+    "y1": {
+      "s1": [
+        { "subject": "تحليل إنشائي (1)", "subjectEn": "Structural Analysis (1)" },
+        { "subject": "الرفع المساحي (المستوي)", "subjectEn": "Plane Surveying" },
+        { "subject": "الرسم المدني (1)", "subjectEn": "Civil Drawing (1)" },
+        { "subject": "رياضيات هندسية (3)", "subjectEn": "Eng. Math (3)" },
+        { "subject": "علم المواد", "subjectEn": "Material Science" },
+        { "subject": "اللغة الإنجليزية الفنية (2)", "subjectEn": "Technical English (2)" }
+      ],
+      "s2": [
+        { "subject": "ميكانيكا إنشائية (1)", "subjectEn": "Structural Mechanics (1)" },
+        { "subject": "تكنولوجيا الخرسانة (1)", "subjectEn": "Concrete Technology (1)" },
+        { "subject": "الجيولوجيا الهندسية", "subjectEn": "Engineering Geology" },
+        { "subject": "الرسم المدني (2)", "subjectEn": "Civil Drawing (2)" },
+        { "subject": "رياضيات وإحصاء", "subjectEn": "Mathematics & Statistics" },
+        { "subject": "خواص واختبار المواد (1)", "subjectEn": "Properties & Testing of Materials (1)" },
+        { "subject": "متطلب جامعي (1)", "subjectEn": "Univ. Elective (1)" }
+      ]
+    },
+    "y2": {
+      "s1": [
+        { "subject": "تحليل إنشائي (2)", "subjectEn": "Structural Analysis (2)" },
+        { "subject": "ميكانيكا التربة (1)", "subjectEn": "Soil Mechanics (1)" },
+        { "subject": "الهيدرولوجيا (1)", "subjectEn": "Hydrology (1)" },
+        { "subject": "ميكانيكا الموائع", "subjectEn": "Fluid Mechanics" },
+        { "subject": "إنشاء مباني", "subjectEn": "Building Construction" },
+        { "subject": "متطلب جامعي (2)", "subjectEn": "Univ. Elective (2)" },
+        { "subject": "متطلب جامعي (3)", "subjectEn": "Univ. Elective (3)" }
+      ],
+      "s2": [
+        { "subject": "ميكانيكا إنشائية (2)", "subjectEn": "Structural Mechanics (2)" },
+        { "subject": "خرسانة مسلحة (1)", "subjectEn": "Reinforced Concrete (1)" },
+        { "subject": "الجيوديسيا والمساحة الجوية", "subjectEn": "Geodesy & Aerial Surveying" },
+        { "subject": "هندسة التشييد (1)", "subjectEn": "Construction Engineering (1)" },
+        { "subject": "هندسة الري والصرف", "subjectEn": "Irrigation & Drainage Engineering" },
+        { "subject": "القانون والحقوق", "subjectEn": "Law & Rights" }
+      ]
+    }
+  },
+  "architecture": {
+    "y1": {
+      "s1": [
+        { "subject": "التصميم المعماري (1) — أ", "subjectEn": "Architectural Design (1) – A" },
+        { "subject": "إنشاء مباني (مستمر)", "subjectEn": "Building Construction (cont.)" },
+        { "subject": "تاريخ ونظريات العمارة (1)", "subjectEn": "History & Theories of Architecture (1)" },
+        { "subject": "دراسات بصرية", "subjectEn": "Visual Studies" },
+        { "subject": "نظرية المنشآت", "subjectEn": "Theory of Structures" },
+        { "subject": "اللغة الإنجليزية الفنية (2)", "subjectEn": "Technical English (2)" },
+        { "subject": "أخلاقيات المهنة", "subjectEn": "Ethics of Career" }
+      ],
+      "s2": [
+        { "subject": "إنشاء مباني (مستمر)", "subjectEn": "Building Construction (cont.)" },
+        { "subject": "التصميم المعماري (1) — ب", "subjectEn": "Architectural Design (1) – B" },
+        { "subject": "إسقاط وظلال ومنظور", "subjectEn": "Sciagraphy & Perspective" },
+        { "subject": "خواص ومقاومة المواد", "subjectEn": "Properties & Strength of Materials" },
+        { "subject": "المساحة", "subjectEn": "Surveying" },
+        { "subject": "مقرر اختياري (1)", "subjectEn": "Elective (1)" },
+        { "subject": "مدخل إلى تاريخ الحضارات", "subjectEn": "Intro to History of Civilizations" }
+      ]
+    },
+    "y2": {
+      "s1": [
+        { "subject": "التصميم المعماري (2) — أ", "subjectEn": "Architectural Design (2) – A" },
+        { "subject": "إنشاء مباني ومواد (مستمر)", "subjectEn": "Building Construction & Materials (cont.)" },
+        { "subject": "تاريخ ونظريات العمارة (2)", "subjectEn": "History & Theories of Architecture (2)" },
+        { "subject": "التحكم البيئي", "subjectEn": "Environmental Control" },
+        { "subject": "ميكانيكا التربة والأساسات", "subjectEn": "Soil Mechanics & Foundations" },
+        { "subject": "المنهج العلمي", "subjectEn": "Scientific Method" },
+        { "subject": "متطلب جامعي (1)", "subjectEn": "Univ. Elective (1)" }
+      ],
+      "s2": [
+        { "subject": "إنشاء مباني ومواد (مستمر)", "subjectEn": "Building Construction & Materials (cont.)" },
+        { "subject": "التصميم المعماري (2) — ب", "subjectEn": "Architectural Design (2) – B" },
+        { "subject": "تاريخ ونظريات التخطيط", "subjectEn": "History & Theories of Planning" },
+        { "subject": "الخرسانة المسلحة والمنشآت المعدنية", "subjectEn": "Reinforced Concrete & Steel Structures" },
+        { "subject": "مقرر اختياري (2)", "subjectEn": "Elective (2)" },
+        { "subject": "الإحصاء والاحتمالات", "subjectEn": "Statistics & Probability" },
+        { "subject": "تصميم الموقع واللاندسكيب", "subjectEn": "Sites Landscape" }
+      ]
+    }
+  }
+}
